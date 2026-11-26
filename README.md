@@ -1,5 +1,7 @@
 # Imperialism II Newspaper Patcher
 
+<img width="388" height="519" alt="image" src="https://github.com/user-attachments/assets/699ef228-f311-417e-a137-f0888ed5c7e5" />
+
 This release adds rotating static newspaper filler articles to the normal Imperialism II end-of-turn summary.
 
 News articles are matched to general time period like they were in Imperialism 1.
